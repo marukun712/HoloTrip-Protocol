@@ -1,0 +1,21 @@
+{
+	"name": "holotrip-protocol",
+	"module": "index.ts",
+	"type": "module",
+	"exports": {
+		".": "./src/transport.ts",
+		"./transports/websocket": "./src/transport/websocket.ts"
+	},
+	"devDependencies": {
+		"@types/bun": "latest"
+	},
+	"peerDependencies": {
+		"typescript": "^5"
+	},
+	"dependencies": {
+		"@noble/curves": "^2.0.1",
+		"@noble/hashes": "^2.0.1",
+		"multiformats": "^13.4.2",
+		"zod": "^4.3.5"
+	}
+}
